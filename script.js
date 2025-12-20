@@ -1,15 +1,4 @@
-// Portfolio JavaScript - Gopichand Dandimeni © 2025
-
-// EmailJS Configuration
-const EMAILJS_CONFIG = {
-  publicKey: 'tQrf5kDN2167TgvY-',
-  serviceId: 'service_b3wheld',
-  contactTemplateId: 'template_9e7vhot',
-  visitorTemplateId: 'template_x86m9hr'
-};
-
-// Initialize EmailJS
-emailjs.init(EMAILJS_CONFIG.publicKey);
+// Portfolio JavaScript - Vaishnavi Goud © 2025
 
 // Global variables for visitor data
 let visitorData = {
@@ -493,83 +482,12 @@ $(document).ready(function() {
         const emailData = {
           name: name,
           timestamp: new Date().toLocaleString(),
-          
-          // Location Data (8 fields)
           country: visitorData.location?.country || 'Unknown',
           region: visitorData.location?.region || 'Unknown',
-          city: visitorData.location?.city || 'Unknown',
-          ip_address: visitorData.location?.ip || 'Unknown',
-          isp: visitorData.location?.isp || 'Unknown',
-          latitude: visitorData.location?.latitude || 'Not available',
-          longitude: visitorData.location?.longitude || 'Not available',
-          gps_accuracy: visitorData.location?.accuracy || 'N/A',
-          
-          // Browser & System (10 fields)
-          browser: visitorData.deviceInfo?.browser || 'Unknown',
-          full_user_agent: visitorData.deviceInfo?.fullUserAgent || 'Unknown',
-          platform: visitorData.deviceInfo?.platform || 'Unknown',
-          vendor: visitorData.deviceInfo?.vendor || 'Unknown',
-          plugins: visitorData.deviceInfo?.plugins || 'None',
-          plugins_count: visitorData.deviceInfo?.pluginsCount || 0,
-          mime_types: visitorData.deviceInfo?.mimeTypes || 0,
-          protocol: visitorData.deviceInfo?.protocol || 'Unknown',
-          do_not_track: visitorData.deviceInfo?.doNotTrack || 'Unknown',
-          cookie_enabled: visitorData.deviceInfo?.cookieEnabled || false,
-          
-          // Language & Locale (4 fields)
-          language: visitorData.deviceInfo?.language || 'Unknown',
-          all_languages: visitorData.deviceInfo?.languages || 'Unknown',
-          timezone: visitorData.deviceInfo?.timezone || 'Unknown',
-          timezone_offset: visitorData.deviceInfo?.timezoneOffset || 'Unknown',
-          
-          // Screen & Display (8 fields)
-          screen_resolution: visitorData.deviceInfo?.screenResolution || 'Unknown',
-          screen_avail_size: visitorData.deviceInfo?.screenAvailSize || 'Unknown',
-          color_depth: visitorData.deviceInfo?.colorDepth || 'Unknown',
-          pixel_depth: visitorData.deviceInfo?.pixelDepth || 'Unknown',
-          pixel_ratio: visitorData.deviceInfo?.pixelRatio || 'Unknown',
-          screen_orientation: visitorData.deviceInfo?.screenOrientation || 'Unknown',
-          window_inner: visitorData.deviceInfo?.windowInner || 'Unknown',
-          window_outer: visitorData.deviceInfo?.windowOuter || 'Unknown',
-          
-          // Hardware (4 fields)
-          hardware_concurrency: visitorData.deviceInfo?.hardwareConcurrency || 'Unknown',
-          device_memory: visitorData.deviceInfo?.deviceMemory || 'Unknown',
-          max_touch_points: visitorData.deviceInfo?.maxTouchPoints || 0,
-          touch_support: visitorData.deviceInfo?.touchSupport || false,
-          
-          // Network (5 fields)
-          connection_type: visitorData.deviceInfo?.connectionType || 'Unknown',
-          connection_speed: visitorData.deviceInfo?.downlink || 'Unknown',
-          rtt: visitorData.deviceInfo?.rtt || 'Unknown',
-          save_data: visitorData.deviceInfo?.saveData || 'Unknown',
-          online_status: visitorData.deviceInfo?.onlineStatus || false,
-          
-          // Navigation (3 fields)
-          referrer: visitorData.deviceInfo?.referrer || 'Direct',
-          page_url: visitorData.deviceInfo?.pageUrl || 'Unknown',
-          session_start: visitorData.deviceInfo?.sessionStart || 'Unknown',
-          session_duration: `${sessionDuration}s`,
-          
-          // Fingerprints (5 fields)
-          canvas_fingerprint: visitorData.deviceInfo?.canvasFingerprint || 'Unknown',
-          webgl_vendor: visitorData.deviceInfo?.webglVendor || 'Unknown',
-          webgl_renderer: visitorData.deviceInfo?.webglRenderer || 'Unknown',
-          audio_fingerprint: visitorData.deviceInfo?.audioFingerprint || 'Unknown',
-          fonts_detected: visitorData.deviceInfo?.fontsDetected || 'None',
-          
-          // Battery (2 fields)
-          battery_level: visitorData.battery?.level || 'Unknown',
-          battery_charging: visitorData.battery?.charging || 'Unknown',
-          
-          // Storage (3 fields)
-          local_storage: visitorData.storage?.localStorage || 'Unknown',
-          session_storage: visitorData.storage?.sessionStorage || 'Unknown',
-          cookies_enabled: visitorData.storage?.cookiesEnabled || 'Unknown'
+          city: visitorData.location?.city || 'Unknown'
         };
 
-        emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.visitorTemplateId, emailData)
-          .catch(error => console.log('Email notification failed:', error));
+        console.log('Visitor data collected:', emailData);
 
         sessionStorage.setItem('visited', 'true');
         sessionStorage.setItem('visitorName', name);
@@ -630,7 +548,7 @@ $(document).ready(function(){
     });
 
     var typed = new Typed(".typing", {
-        strings: ["Student", " cyber forensics leaner", "Explorer", "debugger"],
+        strings: ["Student", "Web Developer", "IoT Innovator", "Problem Solver"],
         typeSpeed: 150,
         backSpeed: 100,
         backDelay: 1000,
@@ -642,7 +560,7 @@ $(document).ready(function(){
     });
 
     var typed2 = new Typed(".typing-2", {
-        strings: ["Student", " cyber forensics leaner", "Explorer", "debugger"],
+        strings: ["Student", "Web Developer", "IoT Innovator", "Problem Solver"],
         typeSpeed: 150,
         backSpeed: 100,
         backDelay: 1000,
@@ -717,32 +635,14 @@ $(document).ready(function(){
         const btn = $('.send-btn');
         const originalText = btn.html();
         
-        btn.html('<i class="fas fa-spinner fa-spin"></i> Sending...');
-        btn.prop('disabled', true);
+        btn.html('<i class="fas fa-check"></i> Message Received!');
+        btn.css('background', 'linear-gradient(135deg, #28a745, #20c997)');
+        $('#contactForm')[0].reset();
         
-        emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.contactTemplateId, {
-          name: name,
-          email: email,
-          subject: subject,
-          message: message
-        })
-        .then(() => {
-          btn.html('<i class="fas fa-check"></i> Message Sent!');
-          btn.css('background', 'linear-gradient(135deg, #28a745, #20c997)');
-          $('#contactForm')[0].reset();
-        })
-        .catch(error => {
-          console.error('Error:', error);
-          btn.html('<i class="fas fa-times"></i> Failed to Send');
-          btn.css('background', 'linear-gradient(135deg, #dc3545, #c82333)');
-        })
-        .finally(() => {
-          btn.prop('disabled', false);
-          setTimeout(() => {
+        setTimeout(() => {
             btn.html(originalText);
             btn.css('background', 'linear-gradient(135deg, crimson, #ff6b6b)');
-          }, 3000);
-        });
+        }, 3000);
     });
 
     $('.row[data-tooltip="Click to copy"]').on('click', function() {

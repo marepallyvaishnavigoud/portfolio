@@ -1,85 +1,72 @@
-# Portfolio Website - Gopichand Dandimeni
+# Vaishnavi Goud - Personal Portfolio Website
 
-## 🔒 Copyright Protected Project
+## 🚀 Modern Portfolio Project
 
-**© 2025 Gopichand Dandimeni. All Rights Reserved.**
+**© 2025 Marepally Vaishnavi Goud. All Rights Reserved.**
 
-This is a personal portfolio website showcasing cybersecurity and digital forensics expertise.
+This is a modern personal portfolio website showcasing web development, IoT innovation, and hackathon projects.
 
-### ⚠️ Important Notice
+### ✨ About Me
 
-This repository contains **copyrighted material** protected under intellectual property laws. 
+Detail-oriented and motivated B.Tech Computer Science Engineering student (2nd Year) with hands-on experience in web development, IoT innovation, and rapid prototyping. Proven ability to deliver technical solutions in high-pressure hackathon environments.
 
-**Unauthorised use is prohibited.**
+### 💼 Professional Experience
 
-### 🛡️ Protection Features
+- **Hackathon Developer** (January 2024 – Present)
+- **Student Innovator** - College Innovation Cell MLRIT (August 2024)
+- Participated in 3+ National Level Hackathons
+- Selected for College Innovation Challenge
 
-- **Code obfuscation** and anti-debugging measures
-- **Right-click disabled** for content protection  
-- **Developer tools blocked** to prevent code inspection
-- **Text selection disabled** to prevent copying
-- **Console warnings** for unauthorized access attempts
+### 🛠️ Technical Skills
 
-### 📋 Features
+#### Web Technologies
+- HTML5, CSS3, JavaScript (Basic)
+- Responsive Web Design
+- Geolocation API
 
-#### 🎯 Core Features
-- 🌟 **3D Animated Welcome Message** with weather effects
-- 🎨 **Interactive UI** with neumorphism design
-- 📧 **Email Integration** via EmailJS
-- 📱 **Responsive Design** for all devices
+#### Hardware & IoT
+- Arduino Microcontrollers
+- Circuit Design
+- Sensor Integration
 
-#### 🆕 New Advanced Features (2025)
-- 🤖 **AI Name Validation** - Detects and blocks fake names using intelligent pattern recognition
-- 🌦️ **Climate-Based Dynamic Theming** - Website theme changes based on visitor's weather (5 themes)
-- 🎨 **3D Effects & Animations** - Enhanced depth and perspective transformations
-- ⚡ **Real-time Validation** - Instant feedback with color-coded input (green/red borders)
+#### Development Tools
+- VS Code, Cursor AI Editor
+- Git, GitHub
 
-### 🚀 Technologies Used
+### 🚀 Featured Projects
 
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Libraries**: jQuery, Typed.js, OwlCarousel
-- **APIs**: OpenWeatherMap, EmailJS, IP Geolocation (ipapi.co)
-- **Design**: Font Awesome, Google Fonts
-- **AI/ML**: Pattern recognition for name validation
-- **Analytics**: Custom data collection system (60+ metrics)
-- **Theming**: Dynamic CSS variables with climate detection
+1. **Automatic Bus Door Opening System** - Arduino, C++, IoT
+2. **Healthcare Reminder Application** - Web Technologies, Cursor IDE
+3. **Location-Based Sports Portal** - HTML, CSS, JavaScript, Geolocation API
 
+### 🎆 Achievements
 
-
-**Delivery:** Real-time email notifications via EmailJS
-
-### 🌦️ Climate Themes
-
-- ☀️ **Hot** (>30°C): Red/Orange warm theme
-- ❄️ **Cold** (<10°C): Blue/Cyan cool theme
-- 🌧️ **Rainy**: Blue/Gray calm theme
-- ⛄ **Snowy**: White/Light elegant theme
-- ☁️ **Cloudy**: Gray/Neutral professional theme
+- Participated in 3+ National Level Hackathons
+- Selected for College Innovation Challenge
+- Hackathon Participation Certifications
+- 95% user satisfaction in healthcare app beta testing
 
 ### 📞 Contact
 
-For licensing inquiries or collaboration:
+- **Email**: marepallyvaishnavigoud@gmail.com
+- **Phone**: +91-7981174401
+- **Location**: Sangareddy, Telangana, India
+- **LinkedIn**: [linkedin.com/in/vaishnavi-goud-4571b8345](https://www.linkedin.com/in/vaishnavi-goud-4571b8345)
+- **GitHub**: [github.com/hema-samsani](https://github.com/hema-samsani)
 
-- **GitHub**: [@Gooichand](https://github.com/Gooichand)
-- **Portfolio**: [Live Demo](https://gooichand.github.io)
+### 🎓 Education
 
-### ⚖️ Legal & Privacy
+- **B.Tech (CSE)** - Marri Laxman Reddy Institute of Technology, Hyderabad (Present - 2nd Year)
+- **Intermediate** - Akshaya Junior College, Sangareddy (2024) - 9.7/10
+- **SSC** - Sri Sathya Sai High School, Sangareddy (2022) - 9.8/10
 
-This project is licensed under a **Modified MIT License** with additional restrictions:
+### 🎯 Interests
 
-- ✅ **Viewing** and **learning** from code is permitted
-- ❌ **Commercial use** requires written permission
-- ❌ **Redistribution** without attribution is prohibited
-- ❌ **Code extraction** for other projects is not allowed
-
-**Privacy Compliance:**
-- ✅ GDPR Compliant - Users informed about data collection
-- ✅ CCPA Compliant - Transparent data practices
-- ✅ IT Act 2000 Compliant - Legal in India
-- ✅ User Consent - Obtained before data collection
-
-**Violation of these terms may result in legal action.**
+- IoT Innovation & DIY Electronics
+- Hackathon Participation
+- Web Development
+- Problem Solving & Strategy Gaming
 
 ---
 
-**Built with ❤️ by Gopichand Dandimeni**
+**Built with ❤️ by Vaishnavi Goud**

@@ -1,4 +1,4 @@
-/* Portfolio Stylesheet - Gopichand Dandimeni © 2025 */
+/* Portfolio Stylesheet - Vaishnavi Goud © 2025 */
 
 /*  import google fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
@@ -1303,40 +1303,6 @@ section .title::after{
     background: crimson!important;
 }
 
-/* media gallery section styling */
-.media-gallery {
-    color: #333;
-    background: #fff;
-    padding: 100px 0;
-}
-.media-gallery .title::before {
-    background: #111;
-}
-.media-gallery .title::after {
-    content: "My Memories";
-    background: #fff;
-    color: crimson;
-}
-.media-gallery .carousel .item {
-    position: relative;
-    padding: 10px;
-}
-.media-gallery .carousel .item img,
-.media-gallery .carousel .item video {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 6px;
-    border: 3px solid crimson;
-    transition: transform 0.3s ease;
-    cursor: pointer;
-}
-.media-gallery .carousel .item img:hover,
-.media-gallery .carousel .item video:hover {
-    transform: scale(1.05);
-    border-color: #fff;
-}
-
 /* Enhanced Contact Section */
 .contact {
     background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -1719,55 +1685,6 @@ footer span a{
 }
 footer span a:hover{
     text-decoration: underline;
-}
-
-/* badges section styling */
-.badges {
-    background: #fff;
-    color: #333;
-    padding: 60px 0;
-}
-.badges .title::before {
-    background: #111;
-}
-.badges .title::after {
-    content: "My Achievements";
-    background: #fff;
-    color: crimson;
-}
-.badges-container {
-    display: flex;
-    overflow-x: auto;
-    white-space: nowrap;
-    padding-bottom: 10px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
-    scrollbar-color: crimson #222;
-}
-.badges-container::-webkit-scrollbar {
-    height: 8px;
-}
-.badges-container::-webkit-scrollbar-track {
-    background: #222;
-}
-.badges-container::-webkit-scrollbar-thumb {
-    background: crimson;
-    border-radius: 10px;
-}
-.badge-img {
-    display: inline-block;
-    width: 140px;
-    height: 140px;
-    margin-right: 15px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid crimson;
-    transition: transform 0.3s ease;
-    cursor: pointer;
-}
-.badge-img:hover {
-    transform: scale(1.1);
-    border-color: #fff;
 }
 
 /* 3D Splash Screen Styles */

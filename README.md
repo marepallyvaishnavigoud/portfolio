@@ -1,8 +1,8 @@
-# Vaishnavi Goud - Personal Portfolio Website
+# Samsani Hema Sri Latha - Personal Portfolio Website
 
 ## 🚀 Modern Portfolio Project
 
-**© 2025 Marepally Vaishnavi Goud. All Rights Reserved.**
+**© 2025 Samsani Hema Sri Latha. All Rights Reserved.**
 
 This is a modern personal portfolio website showcasing web development, IoT innovation, and hackathon projects.
 
@@ -48,7 +48,7 @@ Detail-oriented and motivated B.Tech Computer Science Engineering student (2nd Y
 
 ### 📞 Contact
 
-- **Email**: marepallyvaishnavigoud@gmail.com
+- **Email**: hemasl182006@gmail.com
 - **Phone**: +91-7981174401
 - **Location**: Sangareddy, Telangana, India
 - **LinkedIn**: [linkedin.com/in/vaishnavi-goud-4571b8345](https://www.linkedin.com/in/vaishnavi-goud-4571b8345)
@@ -69,4 +69,4 @@ Detail-oriented and motivated B.Tech Computer Science Engineering student (2nd Y
 
 ---
 
-**Built with ❤️ by Vaishnavi Goud**
+**Built with ❤️ by Samsani Hema Sri Latha**

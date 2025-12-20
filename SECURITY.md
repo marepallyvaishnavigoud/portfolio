@@ -1,46 +1,27 @@
 # Security Policy
 
-## Repository Security & Copyright Protection
+## Reporting a Vulnerability
 
-### Reporting Copyright Violations
+If you discover a security vulnerability in this portfolio website, please report it to:
 
-If you discover unauthorized copies or forks of this repository:
+**Email**: hemasl182006@gmail.com
 
-1. **Immediate Action Required**
-   - Document the violation with screenshots
-   - Note the URL of the infringing repository
-   - Record the date and time of discovery
+Please include:
+- Description of the vulnerability
+- Steps to reproduce
+- Potential impact
+- Suggested fix (if any)
 
-2. **Report to GitHub**
-   - Use GitHub's DMCA takedown form
-   - Provide evidence of original ownership
-   - Include links to both repositories
+I will respond to security reports within 48 hours and provide updates on the fix timeline.
 
-3. **Contact Repository Owner**
-   - **GitHub**: [@Gooichand](https://github.com/Gooichand)
-   - **Email**: Via GitHub profile contact
+## Supported Versions
 
-### Automated Protection Measures
+Only the latest version of this portfolio is supported with security updates.
 
-This repository includes:
-- **Copyright notices** in all source files
-- **Legal warnings** in documentation
-- **Anti-copying measures** in code
-- **DMCA protection** documentation
+## Security Best Practices
 
-### Legal Consequences
-
-Unauthorized copying may result in:
-- **DMCA takedown** of infringing content
-- **Account suspension** by hosting platforms
-- **Legal action** under copyright law
-- **Financial damages** and legal fees
-
-### Legitimate Use
-
-For educational or reference purposes:
-- **Attribution required** in all uses
-- **No commercial use** without permission
-- **Contact owner** for licensing inquiries
-
-**This repository is actively monitored for copyright violations.**
+This portfolio follows security best practices including:
+- Input validation
+- Secure coding practices
+- Regular dependency updates
+- Content Security Policy implementation

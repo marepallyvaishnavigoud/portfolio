@@ -312,6 +312,29 @@ section .title::after{
     color: #fff;
     min-height: 700px;
     font-family: 'Ubuntu', sans-serif;
+    background: #000;
+    overflow: hidden;
+}
+
+/* Warp Speed Starfield Canvas */
+#warp-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Remove old animations */
+.animated-bg {
+    display: none;
+}
+
+.home::before,
+.home::after {
+    display: none;
 }
 .home video {
     position: absolute;
@@ -324,16 +347,21 @@ section .title::after{
     image-rendering: pixelated;
     z-index: -2;
 }
-.home .video-overlay {
-    display: none;
-}
-@keyframes smokeMove {
-    0% { background-position: 0 0; }
-    100% { background-position: 1000px 0; }
+.home video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    opacity: 0.8;
 }
 .home .max-width{
   width: 100%;
   display: flex;
+  position: relative;
+  z-index: 2;
 }
 .home .max-width .row{
   margin-right: 0;
@@ -741,39 +769,16 @@ section .title::after{
     top: 0;
     background: crimson;
 }
-.skills-content .right .html::before{
-    width: 80%;
-}
-.skills-content .right .css::before{
-    width: 65%;
-}
-.skills-content .right .js::before{
-    width: 60%;
-}
-.skills-content .right .php::before{
-    width: 50%;
-}
-.skills-content .right .Cpp::before{
-    width: 50%;
-}
-.skills-content .right .C::before{
-    width: 70%;
-}
-.skills-content .right .Java::before{
-    width: 60%;
-}
-.skills-content .right .DSA::before{
-    width: 80%;
-}
-.skills-content .right .Github::before{
-    width: 70%;
-}
-.skills-content .right .cybersecurity::before{
-    width: 55%;
-}
-.skills-content .right .cyberforensics::before{
-    width: 40%;
-}
+.skills-content .right .skill-c::before{ width: 75%; }
+.skills-content .right .skill-python::before{ width: 70%; }
+.skills-content .right .skill-java::before{ width: 75%; }
+.skills-content .right .skill-html::before{ width: 85%; }
+.skills-content .right .skill-js::before{ width: 70%; }
+.skills-content .right .skill-node::before{ width: 65%; }
+.skills-content .right .skill-mongo::before{ width: 65%; }
+.skills-content .right .skill-flask::before{ width: 60%; }
+.skills-content .right .skill-git::before{ width: 80%; }
+.skills-content .right .skill-dsa::before{ width: 75%; }
 
 /* New styles for interactive Skills section */
 .skill-list {
@@ -1018,6 +1023,15 @@ section .title::after{
     .project-links {
         flex-direction: column;
     }
+    
+    .home::before,
+    .home::after {
+        background-size: 150px 150px, 100px 100px;
+    }
+    
+    .animated-bg {
+        background-size: 80px 80px, 120px 120px, 160px 160px;
+    }
 }
 
 /* teams section styling */
@@ -1079,6 +1093,47 @@ section .title::after{
 .owl-dot.active,
 .owl-dot:hover{
     background: crimson!important;
+}
+
+/* Enhanced Contact Section */
+.contact {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* media gallery section styling */
+.media-gallery {
+    color: #333;
+    background: #fff;
+    padding: 100px 0;
+}
+.media-gallery .title::before {
+    background: #111;
+}
+.media-gallery .title::after {
+    content: "My Memories";
+    background: #fff;
+    color: crimson;
+}
+.media-gallery .carousel .item {
+    position: relative;
+    padding: 10px;
+}
+.media-gallery .carousel .item img,
+.media-gallery .carousel .item video {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 3px solid crimson;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.media-gallery .carousel .item img:hover,
+.media-gallery .carousel .item video:hover {
+    transform: scale(1.05);
+    border-color: #fff;
 }
 
 /* Enhanced Contact Section */
@@ -1870,6 +1925,32 @@ footer span a:hover{
 }
 
 /* responsive media query start */
+/* Additional Dynamic Background Effects */
+.home {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+        linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+    background-size: 400px 400px, 300px 300px, 100% 100%;
+    animation: gradientShift 10s ease-in-out infinite, backgroundMove 20s linear infinite;
+}
+
+@keyframes backgroundMove {
+    0% { background-position: 0% 0%, 100% 100%, 0% 0%; }
+    50% { background-position: 100% 100%, 0% 0%, 0% 0%; }
+    100% { background-position: 0% 0%, 100% 100%, 0% 0%; }
+}
+
+/* Enhanced particle effects */
+.animated-bg {
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.05) 2px, transparent 2px),
+        radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 100px 100px, 150px 150px, 200px 200px;
+    animation: particleMove 25s linear infinite;
+}
+
 @media (max-width: 1104px) {
     .about .about-content .left img{
         height: 350px;
@@ -2013,4 +2094,49 @@ footer span a:hover{
     .weather-info {
         padding: 10px;
     }
+}
+/* Resume-based skills and credential panels */
+.toolkit-panel {
+    align-self: stretch;
+    padding: 28px;
+    border-radius: 14px;
+    background: #f8f9fa;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.toolkit-panel h3 {
+    margin: 0 0 18px;
+    color: #222;
+    font-size: 22px;
+}
+.toolkit-item {
+    display: grid;
+    grid-template-columns: 135px 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid #e5e5e5;
+    color: #555;
+    line-height: 1.55;
+}
+.toolkit-item strong { color: crimson; }
+.credentials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+.credential-card {
+    padding: 26px;
+    border-radius: 12px;
+    background: #fff;
+    color: #444;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+.credential-card > i { color: crimson; font-size: 28px; margin-bottom: 14px; }
+.credential-card h3 { color: #222; font-size: 18px; margin: 0 0 10px; }
+.credential-card p { line-height: 1.6; margin-bottom: 10px; }
+.credential-card a { color: crimson; font-weight: 600; text-decoration: none; }
+.credential-card a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+    .toolkit-item { grid-template-columns: 1fr; gap: 3px; }
+    .toolkit-panel { padding: 22px; }
 }
